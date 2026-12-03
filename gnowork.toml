@@ -1,0 +1,5 @@
+gno = "0.9"
+use (
+	./p/streampay
+	./r/streampay
+)
